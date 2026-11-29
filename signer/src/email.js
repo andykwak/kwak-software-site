@@ -5,7 +5,7 @@ import { wrapKey } from "./licence.js";
 /** What each app is called, and where its key goes, in English and French. */
 export const APP_TEXT = {
   pecan: {
-    title: "Pecan",
+    title: "Pecan Photo Organizer",
     en: "In Pecan, choose Help > Enter licence key…",
     fr: "Dans Pecan, choisissez Aide > Entrer une clé de licence…",
   },
