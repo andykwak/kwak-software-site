@@ -182,10 +182,10 @@ test("a completed sale sends one email with a valid key and its file", async () 
   const email = apis.sent();
   assert.deepEqual(email.to, ["jo@example.com"]);
   assert.equal(email.reply_to, "support@kwaksoftware.ca");
-  assert.equal(email.subject, "Your Pecan licence key");
+  assert.equal(email.subject, "Your Pecan Photo Organizer licence key");
   assert.match(email.text, /^Hi Jo Tremblay,/);
   assert.match(email.text, /Help > Enter licence key/);
-  assert.match(email.text, /Download Pecan: https:\/\/kwaksoftware.ca\/pecan\//);
+  assert.match(email.text, /Download Pecan Photo Organizer: https:\/\/kwaksoftware.ca\/pecan\//);
 
   assert.equal(email.attachments.length, 1);
   assert.equal(email.attachments[0].filename, "pecan.kwaklicense");
@@ -218,7 +218,7 @@ test("a French-speaking buyer gets the email in French", async () => {
   const apis = fakeApis({ customer: { name: "Élise Côté", email: "e@example.ca", locale: "fr-CA" } });
   await handleEvent(transaction(), env, apis.fetchImpl);
   const email = apis.sent();
-  assert.equal(email.subject, "Votre clé de licence Pecan");
+  assert.equal(email.subject, "Votre clé de licence Pecan Photo Organizer");
   assert.match(email.text, /^Bonjour Élise Côté,/);
   assert.match(email.text, /Aide > Entrer une clé de licence/);
 });
