@@ -13,8 +13,14 @@ changes, rename its folders and update the links on both home pages.
 
 ## Selling
 
-ReKarver and Pecan show their prices (CAD) and a "Buying" section with system requirements, but no Buy
-or Download buttons until Paddle checkout and the signed downloads work. The terms of sale and refunds
+ReKarver and Pecan are sold in the Microsoft Store first ($9.89 CAD there; the Store has no $9.99 tier).
+Their pages, and their cards on the home pages, show Microsoft's "Get it from Microsoft" badge linking to
+`https://apps.microsoft.com/detail/<Store ID>` (ReKarver 9NR99SW304FX, Pecan 9MSP59CP607P; French pages add
+`?hl=fr-CA`). The badge files are Microsoft's own, saved unaltered in `assets/store/` (from
+https://apps.microsoft.com/badge, dark style, English and French (Canada)) rather than loaded from Microsoft, so
+visitors' browsers only contact this site. There are no Paddle Buy or Download buttons until Paddle checkout and the
+signed downloads work; the pages say buying on this site comes later. When it opens, add the Buy buttons beside the
+badge, set the website price, and update the terms' opening line. The terms of sale and refunds
 are at `terms/` (French at `fr/conditions/`), and every page's header and footer link to them and to the privacy policy.
 The terms name the seller's legal name (Andrew Kwak, operating as Kwak Software), which Paddle's review asks for;
 keep it the same as the name on the Paddle account. Paddle only handles software, so the site doesn't offer contract work.
