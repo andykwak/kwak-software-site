@@ -14,7 +14,7 @@ changes, rename its folders and update the links on both home pages.
 ## Selling
 
 ReKarver and Pecan are sold in the Microsoft Store first ($9.89 CAD there; the Store has no $9.99 tier).
-Their pages, and their cards on the home pages, show Microsoft's "Get it from Microsoft" badge linking to
+Their pages, and their cards on the home pages, show Microsoft's Store badge ("Download from the Microsoft Store") linking to
 `https://apps.microsoft.com/detail/<Store ID>` (ReKarver 9NR99SW304FX, Pecan 9MSP59CP607P; French pages add
 `?hl=fr-CA`). The badge files are Microsoft's own, saved unaltered in `assets/store/` (from
 https://apps.microsoft.com/badge, dark style, English and French (Canada)) rather than loaded from Microsoft, so
