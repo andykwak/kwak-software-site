@@ -103,5 +103,10 @@ footer .wrap { padding-block: 2rem; display: flex; justify-content: space-betwee
 .banner .price-line strong { color: #fff; font-weight: 500; font-size: 1.05rem; }
 .buying { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.5rem; color: var(--muted); }
 .buying strong { color: var(--ink); font-weight: 600; }
+/* Microsoft's Store badge, used as Microsoft supplies it (no recolouring or cropping),
+   with clear space around it. The files are in assets/store/. */
+.store-badge { display: inline-block; justify-self: start; line-height: 0; margin-top: 0.25rem; }
+.store-badge img { height: 56px; width: auto; display: block; }
+.later-note { margin-top: 1.25rem; color: var(--muted); max-width: 60ch; }
 .soon-note { margin-top: 1.25rem; padding: 0.8rem 1rem; border-radius: 8px; background: var(--amber-soft); color: var(--amber); font-weight: 500; max-width: 60ch; }
 footer a { color: var(--muted); }
