@@ -52,6 +52,9 @@ nav a:hover { color: var(--ink); }
 }
 .btn.primary { background: var(--red); color: var(--paper); }
 .btn.ghost { background: transparent; color: var(--red); }
+button.btn { cursor: pointer; }
+button.btn:disabled { opacity: 0.6; cursor: progress; }
+.btn[hidden], [data-buy-show][hidden] { display: none; }
 .product-hero .wrap { padding-block: clamp(2rem, 5vw, 3.5rem) clamp(2rem, 5vw, 3rem); display: grid; gap: 1.25rem; }
 .title-row { display: flex; gap: 0.9rem; align-items: center; flex-wrap: wrap; }
 .product-hero .lede { font-size: 1.15rem; color: var(--muted); max-width: 56ch; }
@@ -103,6 +106,7 @@ footer .wrap { padding-block: 2rem; display: flex; justify-content: space-betwee
 .banner .price-line strong { color: #fff; font-weight: 500; font-size: 1.05rem; }
 .buying { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.5rem; color: var(--muted); }
 .buying strong { color: var(--ink); font-weight: 600; }
+.buy-row { margin-top: 1.25rem; display: flex; gap: 0.75rem; flex-wrap: wrap; }
 .soon-note { margin-top: 1.25rem; padding: 0.8rem 1rem; border-radius: 8px; background: var(--amber-soft); color: var(--amber); font-weight: 500; max-width: 60ch; }
 footer a { color: var(--muted); }
 
@@ -116,3 +120,9 @@ footer a { color: var(--muted); }
 .shots img { display: block; width: 100%; height: auto; }
 .shots figcaption { color: var(--muted); font-size: 0.95rem; }
 @media (max-width: 760px) { .shots { grid-template-columns: minmax(0, 1fr); } }
+
+/* Download and thank-you pages: numbered steps under the banner. */
+.steps { margin: 0; padding-left: 1.3rem; display: grid; gap: 0.9rem; max-width: 62ch; }
+.steps strong { font-weight: 600; }
+.steps code, .note code { font-family: var(--mono); font-size: 0.85em; }
+.steps + .note ~ .note { margin-top: 0.6rem; }

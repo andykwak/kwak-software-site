@@ -41,9 +41,10 @@
   <div class="banner" style="--banner: #0E7490; --strip: #164E63">
     <div class="wrap banner-top">
       <p class="crumb"><a href="../#apps">← All apps</a></p>
-      <div class="title-row"><img class="app-icon" src="../assets/apps/rekarver-128.png" alt="" width="96" height="96"><div class="title-text"><h1>ReKarver</h1><span class="pill soon">Coming soon</span></div></div>
+      <div class="title-row"><img class="app-icon" src="../assets/apps/rekarver-128.png" alt="" width="96" height="96"><div class="title-text"><h1>ReKarver</h1><span class="pill soon" data-buy-soon>Coming soon</span></div></div>
       <p class="lede">Helps you get photos back from a memory card, USB stick or hard drive. It only reads from the drive and never writes to it.</p>
       <p class="price-line"><strong>$9.99 CAD</strong>, paid once, plus sales tax where it applies. No subscription.</p>
+      <p class="actions"><button type="button" class="btn primary" data-buy="rekarver" hidden>Buy ReKarver</button></p>
     </div>
     <div class="banner-strip">
       <div class="wrap strip-row">
@@ -82,13 +83,14 @@
         <div class="section-head"><span class="label">Buying</span><h2>One price, paid once</h2></div>
         <ul class="buying">
           <li><strong>$9.99 CAD</strong>, paid once, plus sales tax where it applies. No subscription, and nothing renews.</li>
-          <li><strong>No free trial.</strong> You get the download and a licence key, on screen and by email, as soon as you pay.</li>
+          <li><strong>No free trial.</strong> As soon as you pay, you can download ReKarver, and your licence key arrives by email within a few minutes.</li>
           <li><strong>Works offline.</strong> ReKarver checks your key on your computer and never needs the internet, not even for that.</li>
           <li><strong>Updates:</strong> every 1.x version is included.</li>
           <li><strong>Refunds</strong> within 30 days, for any reason. See the <a href="../terms/">terms and refunds</a>.</li>
           <li>Orders are handled by <strong>Paddle</strong>, our reseller, which takes the payment and charges any sales tax.</li>
         </ul>
-        <p class="soon-note">Sales open soon. Buying isn't available yet.</p>
+        <p class="buy-row"><button type="button" class="btn primary" data-buy="rekarver" hidden>Buy ReKarver, $9.99 CAD</button><a class="btn ghost" href="download/" data-buy-show hidden>Already bought? Download</a></p>
+        <p class="soon-note" data-buy-soon>Sales open soon. Buying isn't available yet.</p>
       </div>
       <div class="spec">
         <span class="label">System requirements</span>
@@ -118,5 +120,6 @@
 </footer>
 
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="../assets/buy.js"></script>
 </body>
 </html>

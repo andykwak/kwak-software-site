@@ -13,8 +13,22 @@ changes, rename its folders and update the links on both home pages.
 
 ## Selling
 
-ReKarver and Pecan show their prices (CAD) and a "Buying" section with system requirements, but no Buy
-or Download buttons until Paddle checkout and the signed downloads work. The terms of sale and refunds
+ReKarver and Pecan show their prices (CAD) and a "Buying" section with system requirements.
+
+**Buy buttons.** `assets/buy.js` opens Paddle's checkout over the page. A button marked
+`data-buy="<app>"` stays hidden, and the "Sales open soon" note (`data-buy-soon`) stays shown, until
+`MODE` and that app's client-side token and price id are filled in at the top of the file. Paddle's
+script loads only when someone presses Buy. To test on the real site before going live, add
+`?paddle=sandbox` to the page address: it uses the sandbox token and prices whatever `MODE` says.
+After paying, Paddle sends the buyer to the thank-you page (`rekarver/thanks/`, `fr/rekarver/merci/`).
+In Paddle, under Checkout settings, approve `kwaksoftware.ca` and set the default payment link to
+`https://kwaksoftware.ca/rekarver/`, or live checkouts won't open.
+
+**Downloads.** The signed ReKarver installer is attached to this repository's GitHub release
+`rekarver-v<version>` (the recarve repository is private, so its releases can't be downloaded by
+buyers). The download pages (`rekarver/download/`, `fr/rekarver/telecharger/`) and the thank-you
+pages link to `releases/download/rekarver-v1.0.0/ReKarver-1.0.0.msi`; change those four links for each
+new version. The key email links to the download page (`PRODUCTS` in `signer/wrangler.toml`). The terms of sale and refunds
 are at `terms/` (French at `fr/conditions/`), and every page's header and footer link to them and to the privacy policy.
 The terms name the seller's legal name (Andrew Kwak, operating as Kwak Software), which Paddle's review asks for;
 keep it the same as the name on the Paddle account. Paddle only handles software, so the site doesn't offer contract work.

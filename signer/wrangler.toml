@@ -21,7 +21,7 @@ KWAK_PUBLIC_KEY = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEaf/APNB1xL3CSVNpBJUpiVMx2
 PRODUCTS = '''
 {
   "pro_01m8843a2bcd4s23ahqrxk9j70": { "app": "pecan",    "download": "https://kwaksoftware.ca/pecan/" },
-  "pro_01m88442r21dcqkytdxy6sftss": { "app": "rekarver", "download": "https://kwaksoftware.ca/rekarver/" }
+  "pro_01m88442r21dcqkytdxy6sftss": { "app": "rekarver", "download": "https://kwaksoftware.ca/rekarver/download/" }
 }
 '''
 # Those are Paddle SANDBOX product ids. Live ones replace them at go-live; Purrsor, Phono and MailMove
