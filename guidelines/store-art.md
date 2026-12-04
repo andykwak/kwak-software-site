@@ -14,8 +14,9 @@ smaller sizes Partner Center also takes (720 x 1080 and 1080 x 1080).
 - One solid background in the app's colour, and a band along the bottom in
   its darker colour (for ReKarver, the colour and the strip of its icon).
   No gradients, no photos.
-- The app's icon, large, in the upper middle. If the icon's colour matches the
-  background, frame it in a thin white line so it doesn't disappear.
+- The icon's mark, large, in the upper middle: Pecan's P, ReKarver's R. Not
+  the whole square icon: its darker strip and glyph would repeat the band
+  along the bottom.
 - The app's short name under the icon, in white Public Sans (SemiBold or
   Medium), centred.
 - The photo glyph (the outlined picture with two hills and a sun) in the
