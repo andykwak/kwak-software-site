@@ -12,7 +12,7 @@
 // Client-side tokens and price ids are meant to be public; no secret goes in this file.
 (function () {
   // "off": no buttons. "sandbox": Paddle's test checkout. "live": real sales.
-  var MODE = "off";
+  var MODE = "live";
 
   var PADDLE = {
     sandbox: {
@@ -25,7 +25,7 @@
       },
     },
     live: {
-      token: "", // starts live_
+      token: "live_ad638f67d7c654e0eab141ca6de", // "kwaksoftware.ca site", made 2026-12-04
       prices: {
         pecan: "pri_01m90pz8mx8cc0rqhd8339f2bm",
         rekarver: "pri_01m90q082vwjjpk2d7g535psrn",
