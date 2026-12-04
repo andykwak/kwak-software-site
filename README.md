@@ -22,6 +22,11 @@ The privacy policy's "Buying on this website" section names Paddle, Cloudflare (
 and Resend (emails it); each app's privacy page links to it. Keep prices the same on the home cards,
 the product pages and the terms.
 
+## Store artwork
+
+`guidelines/store-art.md` sets out how each app's Microsoft Store poster and box art are laid out,
+with Pecan's as the reference. It isn't published with the site.
+
 ## Fonts
 
 Public Sans and IBM Plex are served from `assets/fonts/` (latin and latin-ext subsets, SIL OFL),
