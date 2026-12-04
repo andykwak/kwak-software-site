@@ -117,9 +117,35 @@ sandbox checkout.
 
 ### 7. Go live
 
-In live Paddle, make the same API key and notification destination, and copy the live product ids
-into `PRODUCTS`. Then set `PADDLE_ENV = "live"` in `wrangler.toml`, put the live
-`PADDLE_WEBHOOK_SECRET` and `PADDLE_API_KEY` with `secret put` again, and `npx wrangler@4 deploy`.
+Real sales go to a second Worker, `kwak-licence-signer-live`, so the sandbox one keeps working for
+test purchases after launch. Its settings are `[env.live]` in `wrangler.toml` (live product ids,
+`PADDLE_ENV = "live"`), and it has its own four secrets.
+
+The live Paddle side is already made (4 December 2026): the products and prices, an API key
+`kwak-licence-signer-live` (Customers: Read, expires 3 December 2027) and the notification
+destination "Licence signer" pointing at
+`https://kwak-licence-signer-live.kwaksoftware.workers.dev/paddle` (transaction.completed only).
+
+```
+cd C:\code\kwak-software-site\signer
+npx wrangler@4 deploy --env live
+npx wrangler@4 secret put KWAK_LICENSE_PRIVATE_KEY --env live
+npx wrangler@4 secret put PADDLE_WEBHOOK_SECRET --env live
+npx wrangler@4 secret put PADDLE_API_KEY --env live
+npx wrangler@4 secret put RESEND_API_KEY --env live
+```
+
+`PADDLE_WEBHOOK_SECRET` and `PADDLE_API_KEY` are the **live** ones; the private key and the Resend
+key are the same as the sandbox Worker's. Then make one real purchase with your own card, check the
+key unlocks the app, and refund it in Paddle (**Transactions → the order → Refund**).
+
+**The live API key expires on 3 December 2027.** Before then, make a new one with the same
+permission, `secret put PADDLE_API_KEY --env live`, and revoke the old one. Until it is replaced,
+buyers would be charged but get no key.
+
+Only apps with a price in live Paddle can be bought. Purrsor, PhonoOut and MailMove have live
+products but no prices yet: when one is ready, add a one-time CAD price in Paddle and its product
+id to the live `PRODUCTS`, then deploy with `--env live`.
 
 ## Afterwards
 
