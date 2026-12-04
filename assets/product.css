@@ -121,7 +121,9 @@ footer a { color: var(--muted); }
 .shots a:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
 .shots img { display: block; width: 100%; height: auto; }
 .shots figcaption { color: var(--muted); font-size: 0.95rem; }
-@media (max-width: 760px) { .shots { grid-template-columns: minmax(0, 1fr); } }
+.shots.two { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 1120px; }
+.shots.two figure:first-child { max-width: 1117px; }
+@media (max-width: 760px) { .shots, .shots.two { grid-template-columns: minmax(0, 1fr); } }
 
 /* Download and thank-you pages: numbered steps under the banner. */
 .steps { margin: 0; padding-left: 1.3rem; display: grid; gap: 0.9rem; max-width: 62ch; }
