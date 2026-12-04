@@ -1,6 +1,7 @@
 // Makes the link-preview pictures (Open Graph, 1200 x 630) in assets/og/ from the
 // site's own fonts, icons and screenshots. Run from the site root:
-//   node guidelines/og/make-og.js
+//   node guidelines/og/make-og.js            (every card)
+//   node guidelines/og/make-og.js mailmove   (only cards whose name starts with "mailmove")
 // Needs Playwright with Chromium.
 const { chromium } = require("playwright");
 const path = require("path");
@@ -21,6 +22,12 @@ const cards = [
   { out: "rekarver-fr", banner: "#0E7490", strip: "#164E63", icon: "assets/apps/rekarver-128.png",
     name: "ReKarver", line: "Récupérez vos photos sur une carte mémoire, une clé USB ou un disque dur.",
     meta: "Windows · Lit le disque sans y écrire · 9,99&nbsp;$&nbsp;CA", shot: "assets/screens/rekarver-results-fr.webp" },
+  { out: "mailmove", banner: "#1D4ED8", strip: "#1E3A8A", icon: "assets/apps/mailmove-banner.svg",
+    name: "MailMove: MBOX&nbsp;to&nbsp;PST", line: "Move your Gmail into Outlook, privately, on your own computer.",
+    meta: "Windows · Free preview · $24.99&nbsp;CAD&nbsp;once", shot: "assets/screens/mailmove-viewer.webp" },
+  { out: "mailmove-fr", banner: "#1D4ED8", strip: "#1E3A8A", icon: "assets/apps/mailmove-banner.svg",
+    name: "MailMove&nbsp;: MBOX vers&nbsp;PST", line: "Transférez votre Gmail dans Outlook, en toute confidentialité, sur votre ordinateur.",
+    meta: "Windows · Aperçu gratuit · 24,99&nbsp;$&nbsp;CA", shot: "assets/screens/mailmove-viewer.webp" },
   { out: "kwak", banner: "#c4261a", strip: "#8f1c13", icon: null,
     name: "Kwak Software", line: "Desktop apps that run on your own computer and leave your personal data alone.",
     meta: "Made in Ottawa", shot: "assets/screens/pecan-timeline.webp" },
@@ -57,7 +64,8 @@ p { font-size: 30px; line-height: 1.3; color: rgba(255,255,255,.92); }
 (async () => {
   const browser = await chromium.launch();
   const tab = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
-  for (const c of cards) {
+  const only = process.argv[2];
+  for (const c of cards.filter((c) => !only || c.out.startsWith(only))) {
     const tmp = path.join(require("os").tmpdir(), "og-card.html");
     require("fs").writeFileSync(tmp, page(c));
     await tab.goto("file://" + tmp, { waitUntil: "load" });

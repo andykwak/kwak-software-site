@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kwaksoftware.ca/fr/conditions/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kwaksoftware.ca/fr/conditions/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://kwaksoftware.ca/fr/confidentialite/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://kwaksoftware.ca/fr/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://kwaksoftware.ca/fr/mailmove/confidentialite/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://kwaksoftware.ca/fr/mailmove/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://kwaksoftware.ca/fr/mailmove/telecharger/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://kwaksoftware.ca/fr/pecan/confidentialite/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://kwaksoftware.ca/fr/pecan/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://kwaksoftware.ca/fr/pecan/telecharger/</loc><lastmod>2026-12-04</lastmod></url>
@@ -16,6 +19,9 @@
   <url><loc>https://kwaksoftware.ca/fr/rekarver/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://kwaksoftware.ca/fr/rekarver/telecharger/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://kwaksoftware.ca/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://kwaksoftware.ca/mailmove/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://kwaksoftware.ca/mailmove/download/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://kwaksoftware.ca/mailmove/privacy/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://kwaksoftware.ca/pecan/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://kwaksoftware.ca/pecan/download/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://kwaksoftware.ca/pecan/privacy/</loc><lastmod>2026-12-04</lastmod></url>
@@ -29,5 +35,5 @@
   <url><loc>https://kwaksoftware.ca/rekarver/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://kwaksoftware.ca/rekarver/download/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://kwaksoftware.ca/rekarver/privacy/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://kwaksoftware.ca/terms/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://kwaksoftware.ca/terms/</loc><lastmod>2026-12-04</lastmod></url>
 </urlset>
