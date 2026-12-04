@@ -24,5 +24,32 @@ PRODUCTS = '''
   "pro_01m88442r21dcqkytdxy6sftss": { "app": "rekarver", "download": "https://kwaksoftware.ca/rekarver/" }
 }
 '''
-# Those are Paddle SANDBOX product ids. Live ones replace them at go-live; Purrsor, Phono and MailMove
-# are added when they have Paddle products.
+# Those are Paddle SANDBOX product ids. The live signer below has its own list.
+
+# The live signer: a second Worker, kwak-licence-signer-live, for real sales. Deploy it with
+# `npx wrangler@4 deploy --env live` and give it its own secrets with `--env live` (see README.md,
+# "Go live"). Paddle's live notification points at https://kwak-licence-signer-live.kwaksoftware.workers.dev/paddle.
+# The sandbox Worker above keeps running, so test purchases still work after launch.
+# Wrangler doesn't copy [vars] into an environment, so every value is repeated here.
+[env.live]
+name = "kwak-licence-signer-live"
+workers_dev = true
+
+[env.live.observability]
+enabled = true
+
+[env.live.vars]
+PADDLE_ENV = "live"
+EMAIL_FROM = "Kwak Software <licences@kwaksoftware.ca>"
+SUPPORT_EMAIL = "support@kwaksoftware.ca"
+KWAK_PUBLIC_KEY = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEaf/APNB1xL3CSVNpBJUpiVMx2id9w1ntEqr2mcmoOBZbHKmd5RlGVgxsFHKhLB0KUatQn/ATI9fm0H+UbL2aAw=="
+# Live Paddle product ids (made 2026-12-04). Only Pecan Photo Organizer and ReKarver have prices, so
+# only they can be bought. Purrsor (pro_01m90px9kfdyvryd7067q99d6y), PhonoOut
+# (pro_01m90pxk16xj3s6b0m9dczg0rs) and MailMove (pro_01m90pxvw0eb04c7ev8ty0ceqs) exist in Paddle with no
+# price; add each here when its price is added.
+PRODUCTS = '''
+{
+  "pro_01m90pwfh6eez12jsxg6ke5rap": { "app": "pecan",    "download": "https://kwaksoftware.ca/pecan/" },
+  "pro_01m90pwy37w9w7gvjryqbw4gw1": { "app": "rekarver", "download": "https://kwaksoftware.ca/rekarver/download/" }
+}
+'''
