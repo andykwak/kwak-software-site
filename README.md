@@ -6,14 +6,14 @@ No build step: edit the HTML and push.
 
 ## Product pages
 
-Each app has its own page: `rekarver/`, `rekarver-documents/`, `pecan/`, `purrsor/` and `phonoout/`, with French copies under
+Each app has its own page: `rekarver/`, `rekarver-documents/`, `pecan/`, `mailmove/`, `purrsor/` and `phonoout/`, with French copies under
 `fr/` at the same paths. They share `assets/product.css`. The home pages keep a short card for each app
-that links to its page. Each page opens with a banner in the app's icon colours, after ReKarver's splash screen; the colours, icon and line drawing for each app are in one place in the page generator's `LOOK` table (copied into each page). App icons live in `assets/apps/`. Screenshots live in `assets/screens/` as WebP (full size 1282 px wide and an 800 px copy, `-fr` for the French page); Pecan's and ReKarver's are their Microsoft Store screenshots without the padding at the sides, so update both together. Names and branding for the apps still in development aren't final: if a name
+that links to its page. Each page opens with a banner in the app's icon colours, after ReKarver's splash screen; the colours, icon and line drawing for each app are in one place in the page generator's `LOOK` table (copied into each page). App icons live in `assets/apps/`. Screenshots live in `assets/screens/` as WebP (full size 1282 px wide and an 800 px copy, `-fr` for the French page); MailMove's come from its headless screenshot tool and are the same on the French page (the app is in English); Pecan's and ReKarver's are their Microsoft Store screenshots without the padding at the sides, so update both together. Names and branding for the apps still in development aren't final: if a name
 changes, rename its folders and update the links on both home pages.
 
 ## Selling
 
-ReKarver and Pecan show their prices (CAD) and a "Buying" section with system requirements.
+ReKarver, Pecan and MailMove show their prices (CAD) and a "Buying" section with system requirements.
 
 **Buy buttons.** `assets/buy.js` opens Paddle's checkout over the page. A button marked
 `data-buy="<app>"` stays hidden, and the "Sales open soon" note (`data-buy-soon`) stays shown, until
@@ -22,17 +22,17 @@ script loads only when someone presses Buy. To test on the real site before goin
 `?paddle=sandbox` to the page address: it uses the sandbox token and prices whatever `MODE` says.
 The price ids for Pecan and ReKarver (sandbox and live) are already in; only the tokens and `MODE` are
 missing. After paying, Paddle sends the buyer to the app's thank-you page (`rekarver/thanks/`,
-`fr/rekarver/merci/`, `pecan/thanks/`, `fr/pecan/merci/`). Pecan's page shows "Download the free trial"
+`fr/rekarver/merci/`, `pecan/thanks/`, `fr/pecan/merci/`, `mailmove/thanks/`, `fr/mailmove/merci/`). MailMove has no price id yet, so its Buy button stays hidden until its live price is added to `buy.js`. Pecan's page shows "Download the free trial"
 (`data-buy-show`) next to its Buy button, so the trial download appears together with sales.
 In Paddle, under Checkout settings, approve `kwaksoftware.ca` and set the default payment link to
 `https://kwaksoftware.ca/rekarver/`, or live checkouts won't open.
 
 **Downloads.** The signed installers are attached to this repository's GitHub releases,
-`rekarver-v<version>` and `pecan-v<version>` (the app repositories are private, so their releases can't
+`rekarver-v<version>`, `pecan-v<version>` and `mailmove-v<version>` (the app repositories are private, so their releases can't
 be downloaded by buyers). The download pages (`rekarver/download/`, `fr/rekarver/telecharger/`,
 `pecan/download/`, `fr/pecan/telecharger/`) and the thank-you pages link to
-`releases/download/rekarver-v1.0.0/ReKarver-1.0.0.msi` and `releases/download/pecan-v1.0.0/Pecan-1.0.0.msi`;
-change those links for each new version. Pecan's download page is also its free-trial download. The key
+`releases/download/rekarver-v1.0.0/ReKarver-1.0.0.msi`, `releases/download/pecan-v1.0.0/Pecan-1.0.0.msi` and `releases/download/mailmove-v1.0.0/MailMove-1.0.0.msi`;
+change those links for each new version. Pecan's and MailMove's download pages are also their free-trial downloads. The key
 email links to the app's download page (`PRODUCTS` in `signer/wrangler.toml`).
 
 **Microsoft Store.** Both apps are waiting on Store certification, so their pages say "Coming soon to
