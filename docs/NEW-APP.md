@@ -26,7 +26,7 @@ live only in the owner's password manager and in the Cloudflare Worker's secrets
 | Signing tool (`kwak-license new-keys / sign / check`) | pecan `tools/KwakLicense` |
 | Licence signer (Paddle webhook → key → email) | this repo, `signer/` and `signer/README.md` |
 | Buy buttons | this repo, `assets/buy.js` |
-| Services, secret names, rotating and redeploying | this repo, `docs/OPERATIONS.md` |
+| Services, secret names, rotating and redeploying | this repo, `docs/OPERATIONS.md` (PR #18 until it is merged) |
 | Code signing script, MSI (EN+FR), MSIX | pecan `packaging/` (`signing.ps1`, `make-msi.ps1`, `msi-languages.ps1`, `make-msix.ps1`) |
 | CI release job (signs with Azure, no stored secret) | pecan `.github/workflows/ci.yml`, job `release` |
 | Store steps, worked example | pecan `docs/STORE.md` |
