@@ -19,16 +19,23 @@
       // Paddle sandbox > Developer tools > Authentication > Client-side tokens (starts test_).
       token: "",
       // Paddle sandbox > Catalog > Products > the app > its price (starts pri_).
-      prices: { rekarver: "" },
+      prices: {
+        pecan: "pri_01m8845v9371nkx45w365ef5fh",
+        rekarver: "pri_01m8846y7cm7pceg1yr10tgrzt",
+      },
     },
     live: {
       token: "", // starts live_
-      prices: { rekarver: "" },
+      prices: {
+        pecan: "pri_01m90pz8mx8cc0rqhd8339f2bm",
+        rekarver: "pri_01m90q082vwjjpk2d7g535psrn",
+      },
     },
   };
 
   // Where Paddle sends the buyer after paying, per app and language.
   var THANKS = {
+    pecan: { en: "/pecan/thanks/", fr: "/fr/pecan/merci/" },
     rekarver: { en: "/rekarver/thanks/", fr: "/fr/rekarver/merci/" },
   };
 

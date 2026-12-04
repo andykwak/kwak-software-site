@@ -20,15 +20,24 @@ ReKarver and Pecan show their prices (CAD) and a "Buying" section with system re
 `MODE` and that app's client-side token and price id are filled in at the top of the file. Paddle's
 script loads only when someone presses Buy. To test on the real site before going live, add
 `?paddle=sandbox` to the page address: it uses the sandbox token and prices whatever `MODE` says.
-After paying, Paddle sends the buyer to the thank-you page (`rekarver/thanks/`, `fr/rekarver/merci/`).
+The price ids for Pecan and ReKarver (sandbox and live) are already in; only the tokens and `MODE` are
+missing. After paying, Paddle sends the buyer to the app's thank-you page (`rekarver/thanks/`,
+`fr/rekarver/merci/`, `pecan/thanks/`, `fr/pecan/merci/`). Pecan's page shows "Download the free trial"
+(`data-buy-show`) next to its Buy button, so the trial download appears together with sales.
 In Paddle, under Checkout settings, approve `kwaksoftware.ca` and set the default payment link to
 `https://kwaksoftware.ca/rekarver/`, or live checkouts won't open.
 
-**Downloads.** The signed ReKarver installer is attached to this repository's GitHub release
-`rekarver-v<version>` (the recarve repository is private, so its releases can't be downloaded by
-buyers). The download pages (`rekarver/download/`, `fr/rekarver/telecharger/`) and the thank-you
-pages link to `releases/download/rekarver-v1.0.0/ReKarver-1.0.0.msi`; change those four links for each
-new version. The key email links to the download page (`PRODUCTS` in `signer/wrangler.toml`). The terms of sale and refunds
+**Downloads.** The signed installers are attached to this repository's GitHub releases,
+`rekarver-v<version>` and `pecan-v<version>` (the app repositories are private, so their releases can't
+be downloaded by buyers). The download pages (`rekarver/download/`, `fr/rekarver/telecharger/`,
+`pecan/download/`, `fr/pecan/telecharger/`) and the thank-you pages link to
+`releases/download/rekarver-v1.0.0/ReKarver-1.0.0.msi` and `releases/download/pecan-v1.0.0/Pecan-1.0.0.msi`;
+change those links for each new version. Pecan's download page is also its free-trial download. The key
+email links to the app's download page (`PRODUCTS` in `signer/wrangler.toml`).
+
+**Microsoft Store.** Both apps are waiting on Store certification, so their pages say "Coming soon to
+the Microsoft Store too" (`store-line`) and the Buying lists have a Microsoft Store line. When the Store
+listings are live, replace those with the "Get it from Microsoft" badges (draft PR #20 has them). The terms of sale and refunds
 are at `terms/` (French at `fr/conditions/`), and every page's header and footer link to them and to the privacy policy.
 The terms name the seller's legal name (Andrew Kwak, operating as Kwak Software), which Paddle's review asks for;
 keep it the same as the name on the Paddle account. Paddle only handles software, so the site doesn't offer contract work.

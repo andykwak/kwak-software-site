@@ -41,9 +41,11 @@
   <div class="banner" style="--banner: #9A2018; --strip: #6A140F">
     <div class="wrap banner-top">
       <p class="crumb"><a href="../../fr/#apps">← Toutes les applications</a></p>
-      <div class="title-row"><img class="app-icon" src="../../assets/apps/pecan-banner.svg" alt="" width="96" height="96"><div class="title-text"><h1>Pecan Photo Organizer</h1><span class="pill soon">Bientôt disponible</span></div></div>
+      <div class="title-row"><img class="app-icon" src="../../assets/apps/pecan-banner.svg" alt="" width="96" height="96"><div class="title-text"><h1>Pecan Photo Organizer</h1><span class="pill soon" data-buy-soon>Bientôt disponible</span></div></div>
       <p class="lede">Un organiseur rapide pour les photos et les vidéos de votre ordinateur. Tout se passe sur votre ordinateur.</p>
       <p class="price-line"><strong>Essai gratuit de 14 jours</strong>, puis <strong>9,99 $ CA</strong>, payé une seule fois, plus les taxes s'il y a lieu.</p>
+      <p class="actions"><a class="btn primary" href="telecharger/" data-buy-show hidden>Télécharger l'essai gratuit</a><button type="button" class="btn ghost" data-buy="pecan" hidden>Acheter une clé de licence</button></p>
+      <p class="store-line">Bientôt aussi dans le Microsoft Store.</p>
     </div>
     <div class="banner-strip">
       <div class="wrap strip-row">
@@ -113,8 +115,10 @@
           <li><strong>Mises à jour :</strong> toutes les versions 1.x sont incluses.</li>
           <li><strong>Remboursement</strong> dans les 30 jours, pour n'importe quelle raison. Voir les <a href="../../fr/conditions/">conditions et remboursements</a>.</li>
           <li>Les commandes sont gérées par <strong>Paddle</strong>, notre revendeur, qui reçoit le paiement et perçoit les taxes.</li>
+          <li><strong>Microsoft Store :</strong> bientôt offert, si vous préférez acheter là. Microsoft s'occupe alors du paiement, des mises à jour et des remboursements.</li>
         </ul>
-        <p class="soon-note">Le téléchargement de l'essai et la vente commencent bientôt. Ni l'un ni l'autre n'est encore offert.</p>
+        <p class="buy-row"><a class="btn primary" href="telecharger/" data-buy-show hidden>Télécharger l'essai gratuit</a><button type="button" class="btn ghost" data-buy="pecan" hidden>Acheter une clé de licence, 9,99 $ CA</button></p>
+        <p class="soon-note" data-buy-soon>Le téléchargement de l'essai et la vente commencent bientôt. Ni l'un ni l'autre n'est encore offert.</p>
       </div>
       <div class="spec">
         <span class="label">Configuration requise</span>
@@ -144,5 +148,6 @@
 </footer>
 
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="../../assets/buy.js"></script>
 </body>
 </html>
