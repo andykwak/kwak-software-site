@@ -77,7 +77,15 @@ link to that inbox; click it and every message after that is delivered.
 4. Once the certificate is issued, tick **Enforce HTTPS**. Paddle's review requires HTTPS, and without this tick plain
    `http://` addresses load without redirecting.
 
-`sitemap.xml` lists every page and `robots.txt` points to it. Add a page's URL to the sitemap when you add a page.
+`sitemap.xml` lists every page and `robots.txt` points to it. Add a page's URL to the sitemap when you add a page, with a `lastmod` date, and update a page's `lastmod` when its content changes.
+
+Each app page and home page has, in its `<head>`: a title that says what the app does in the words people search
+for (the app's name first), a description of about 150 to 160 characters, link-preview tags (Open Graph and
+`twitter:card`) and product data for search engines (`SoftwareApplication` JSON-LD on app pages, `Organization`
+on home pages). Keep English and French in step, and keep the price and trial in that data the same as the page.
+The preview pictures (1200 × 630) are in `assets/og/`, made by `node guidelines/og/make-og.js` from the
+screenshots and icons; run it again when a screenshot changes. Pages that are on sale show their live state in
+the HTML itself; `data-buy-soon` notes are only for apps not yet on sale.
 
 The site-wide privacy policy is at https://kwaksoftware.ca/privacy/ (French: /fr/confidentialite/). It
 covers the website, contact, the Microsoft Store and your rights, and links to each app's own privacy

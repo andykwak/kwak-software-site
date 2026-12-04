@@ -130,3 +130,7 @@ footer a { color: var(--muted); }
 .steps strong { font-weight: 600; }
 .steps code, .note code { font-family: var(--mono); font-size: 0.85em; }
 .steps + .note ~ .note { margin-top: 0.6rem; }
+
+/* Questions: short answers to what people ask before buying. */
+.faq { display: grid; gap: 1.4rem; max-width: 70ch; }
+.faq p { margin-top: 0.35rem; color: var(--muted); }
