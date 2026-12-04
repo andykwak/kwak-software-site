@@ -105,3 +105,14 @@ footer .wrap { padding-block: 2rem; display: flex; justify-content: space-betwee
 .buying strong { color: var(--ink); font-weight: 600; }
 .soon-note { margin-top: 1.25rem; padding: 0.8rem 1rem; border-radius: 8px; background: var(--amber-soft); color: var(--amber); font-weight: 500; max-width: 60ch; }
 footer a { color: var(--muted); }
+
+/* Screenshots: the app's Microsoft Store screenshots, the first one large and the rest in a row
+   below it. Each opens full size. */
+.shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin: 0; }
+.shots figure { margin: 0; display: grid; gap: 0.6rem; align-content: start; }
+.shots figure:first-child { grid-column: 1 / -1; }
+.shots a { display: block; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); background: #1a1d22; }
+.shots a:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+.shots img { display: block; width: 100%; height: auto; }
+.shots figcaption { color: var(--muted); font-size: 0.95rem; }
+@media (max-width: 760px) { .shots { grid-template-columns: minmax(0, 1fr); } }
