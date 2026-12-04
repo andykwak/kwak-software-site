@@ -1,5 +1,6 @@
-# GitHub Pages: the licence signer is a Cloudflare Worker, and guidelines/ holds notes
-# for making the apps' artwork; neither is part of the website.
+# GitHub Pages: the licence signer is a Cloudflare Worker, guidelines/ holds notes for making the
+# apps' artwork, and docs/ holds notes for running the business; none of them is part of the website.
 exclude:
   - signer
   - guidelines
+  - docs
