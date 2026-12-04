@@ -20,8 +20,8 @@ KWAK_PUBLIC_KEY = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEaf/APNB1xL3CSVNpBJUpiVMx2
 # Paddle product ids (Catalog > Products) to apps. "major" defaults to 1; "download" is optional.
 PRODUCTS = '''
 {
-  "pro_01m8843a2bcd4s23ahqrxk9j70": { "app": "pecan",    "download": "https://kwaksoftware.ca/pecan/" },
-  "pro_01m88442r21dcqkytdxy6sftss": { "app": "rekarver", "download": "https://kwaksoftware.ca/rekarver/" }
+  "pro_01m8843a2bcd4s23ahqrxk9j70": { "app": "pecan",    "download": "https://kwaksoftware.ca/pecan/download/" },
+  "pro_01m88442r21dcqkytdxy6sftss": { "app": "rekarver", "download": "https://kwaksoftware.ca/rekarver/download/" }
 }
 '''
 # Those are Paddle SANDBOX product ids. The live signer below has its own list.
@@ -49,7 +49,7 @@ KWAK_PUBLIC_KEY = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEaf/APNB1xL3CSVNpBJUpiVMx2
 # price; add each here when its price is added.
 PRODUCTS = '''
 {
-  "pro_01m90pwfh6eez12jsxg6ke5rap": { "app": "pecan",    "download": "https://kwaksoftware.ca/pecan/" },
+  "pro_01m90pwfh6eez12jsxg6ke5rap": { "app": "pecan",    "download": "https://kwaksoftware.ca/pecan/download/" },
   "pro_01m90pwy37w9w7gvjryqbw4gw1": { "app": "rekarver", "download": "https://kwaksoftware.ca/rekarver/download/" }
 }
 '''

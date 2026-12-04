@@ -41,9 +41,11 @@
   <div class="banner" style="--banner: #9A2018; --strip: #6A140F">
     <div class="wrap banner-top">
       <p class="crumb"><a href="../#apps">← All apps</a></p>
-      <div class="title-row"><img class="app-icon" src="../assets/apps/pecan-banner.svg" alt="" width="96" height="96"><div class="title-text"><h1>Pecan Photo Organizer</h1><span class="pill soon">Coming soon</span></div></div>
+      <div class="title-row"><img class="app-icon" src="../assets/apps/pecan-banner.svg" alt="" width="96" height="96"><div class="title-text"><h1>Pecan Photo Organizer</h1><span class="pill soon" data-buy-soon>Coming soon</span></div></div>
       <p class="lede">A fast photo organizer for the photos and videos on your computer. Everything it does happens on your computer.</p>
       <p class="price-line"><strong>Free 14-day trial</strong>, then <strong>$9.99 CAD</strong>, paid once, plus sales tax where it applies.</p>
+      <p class="actions"><a class="btn primary" href="download/" data-buy-show hidden>Download the free trial</a><button type="button" class="btn ghost" data-buy="pecan" hidden>Buy a licence key</button></p>
+      <p class="store-line">Coming soon to the Microsoft Store too.</p>
     </div>
     <div class="banner-strip">
       <div class="wrap strip-row">
@@ -113,8 +115,10 @@
           <li><strong>Updates:</strong> every 1.x version is included.</li>
           <li><strong>Refunds</strong> within 30 days, for any reason. See the <a href="../terms/">terms and refunds</a>.</li>
           <li>Orders are handled by <strong>Paddle</strong>, our reseller, which takes the payment and charges any sales tax.</li>
+          <li><strong>Microsoft Store:</strong> coming soon, if you'd rather buy there. Microsoft then handles the payment, updates and refunds.</li>
         </ul>
-        <p class="soon-note">The trial download and sales open soon. Neither is available yet.</p>
+        <p class="buy-row"><a class="btn primary" href="download/" data-buy-show hidden>Download the free trial</a><button type="button" class="btn ghost" data-buy="pecan" hidden>Buy a licence key, $9.99 CAD</button></p>
+        <p class="soon-note" data-buy-soon>The trial download and sales open soon. Neither is available yet.</p>
       </div>
       <div class="spec">
         <span class="label">System requirements</span>
@@ -144,5 +148,6 @@
 </footer>
 
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="../assets/buy.js"></script>
 </body>
 </html>

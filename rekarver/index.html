@@ -41,9 +41,11 @@
   <div class="banner" style="--banner: #0E7490; --strip: #164E63">
     <div class="wrap banner-top">
       <p class="crumb"><a href="../#apps">← All apps</a></p>
-      <div class="title-row"><img class="app-icon" src="../assets/apps/rekarver-128.png" alt="" width="96" height="96"><div class="title-text"><h1>ReKarver</h1><span class="pill soon">Coming soon</span></div></div>
+      <div class="title-row"><img class="app-icon" src="../assets/apps/rekarver-128.png" alt="" width="96" height="96"><div class="title-text"><h1>ReKarver</h1><span class="pill soon" data-buy-soon>Coming soon</span></div></div>
       <p class="lede">Helps you get photos back from a memory card, USB stick or hard drive. It only reads from the drive and never writes to it.</p>
       <p class="price-line"><strong>$9.99 CAD</strong>, paid once, plus sales tax where it applies. No subscription.</p>
+      <p class="actions"><button type="button" class="btn primary" data-buy="rekarver" hidden>Buy ReKarver</button></p>
+      <p class="store-line">Coming soon to the Microsoft Store too.</p>
     </div>
     <div class="banner-strip">
       <div class="wrap strip-row">
@@ -52,6 +54,26 @@
       </div>
     </div>
   </div>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head"><span class="label">Screenshots</span><h2>See it in action</h2></div>
+      <div class="shots two">
+        <figure>
+          <a href="../assets/screens/rekarver-results.webp"><img src="../assets/screens/rekarver-results.webp" srcset="../assets/screens/rekarver-results-800.webp 800w, ../assets/screens/rekarver-results.webp 1117w" sizes="(max-width: 1120px) calc(100vw - 32px), 1117px" width="1117" height="749" alt="ReKarver’s results: 90 photos found on a USB flash drive, shown as thumbnails with three selected, and a notice offering to scan the free space"></a>
+          <figcaption>Browse the photos it finds, select the ones you want, and save just those</figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/screens/rekarver-viewer.webp"><img src="../assets/screens/rekarver-viewer.webp" srcset="../assets/screens/rekarver-viewer-800.webp 800w, ../assets/screens/rekarver-viewer.webp 1118w" sizes="(max-width: 760px) calc(100vw - 32px), 534px" width="1118" height="750" alt="ReKarver’s viewer showing one recovered photo large, with its size and the date it was taken" loading="lazy"></a>
+          <figcaption>See each photo large and check it before you save it</figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/screens/rekarver-drives.webp"><img src="../assets/screens/rekarver-drives.webp" width="571" height="611" alt="ReKarver’s first screen: the drives on this PC in a tree, and the scan types Quick scan, Scan free space and Scan whole drive" loading="lazy"></a>
+          <figcaption>Choose the drive or memory card and how deep to look</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
 
   <section class="band">
     <div class="wrap overview">
@@ -82,13 +104,15 @@
         <div class="section-head"><span class="label">Buying</span><h2>One price, paid once</h2></div>
         <ul class="buying">
           <li><strong>$9.99 CAD</strong>, paid once, plus sales tax where it applies. No subscription, and nothing renews.</li>
-          <li><strong>No free trial.</strong> You get the download and a licence key, on screen and by email, as soon as you pay.</li>
+          <li><strong>No free trial.</strong> As soon as you pay, you can download ReKarver, and your licence key arrives by email within a few minutes.</li>
           <li><strong>Works offline.</strong> ReKarver checks your key on your computer and never needs the internet, not even for that.</li>
           <li><strong>Updates:</strong> every 1.x version is included.</li>
           <li><strong>Refunds</strong> within 30 days, for any reason. See the <a href="../terms/">terms and refunds</a>.</li>
           <li>Orders are handled by <strong>Paddle</strong>, our reseller, which takes the payment and charges any sales tax.</li>
+          <li><strong>Microsoft Store:</strong> coming soon, if you'd rather buy there. Microsoft then handles the payment, updates and refunds.</li>
         </ul>
-        <p class="soon-note">Sales open soon. Buying isn't available yet.</p>
+        <p class="buy-row"><button type="button" class="btn primary" data-buy="rekarver" hidden>Buy ReKarver, $9.99 CAD</button><a class="btn ghost" href="download/" data-buy-show hidden>Already bought? Download</a></p>
+        <p class="soon-note" data-buy-soon>Sales open soon. Buying isn't available yet.</p>
       </div>
       <div class="spec">
         <span class="label">System requirements</span>
@@ -118,5 +142,6 @@
 </footer>
 
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="../assets/buy.js"></script>
 </body>
 </html>

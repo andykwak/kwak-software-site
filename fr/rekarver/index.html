@@ -41,9 +41,11 @@
   <div class="banner" style="--banner: #0E7490; --strip: #164E63">
     <div class="wrap banner-top">
       <p class="crumb"><a href="../../fr/#apps">← Toutes les applications</a></p>
-      <div class="title-row"><img class="app-icon" src="../../assets/apps/rekarver-128.png" alt="" width="96" height="96"><div class="title-text"><h1>ReKarver</h1><span class="pill soon">Bientôt disponible</span></div></div>
+      <div class="title-row"><img class="app-icon" src="../../assets/apps/rekarver-128.png" alt="" width="96" height="96"><div class="title-text"><h1>ReKarver</h1><span class="pill soon" data-buy-soon>Bientôt disponible</span></div></div>
       <p class="lede">Récupère vos photos sur une carte mémoire, une clé USB ou un disque dur. L'application lit le disque sans jamais y écrire.</p>
       <p class="price-line"><strong>9,99 $ CA</strong>, payé une seule fois, plus les taxes s'il y a lieu. Aucun abonnement.</p>
+      <p class="actions"><button type="button" class="btn primary" data-buy="rekarver" hidden>Acheter ReKarver</button></p>
+      <p class="store-line">Bientôt aussi dans le Microsoft Store.</p>
     </div>
     <div class="banner-strip">
       <div class="wrap strip-row">
@@ -52,6 +54,26 @@
       </div>
     </div>
   </div>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head"><span class="label">Captures d’écran</span><h2>ReKarver en images</h2></div>
+      <div class="shots two">
+        <figure>
+          <a href="../../assets/screens/rekarver-results-fr.webp"><img src="../../assets/screens/rekarver-results-fr.webp" srcset="../../assets/screens/rekarver-results-fr-800.webp 800w, ../../assets/screens/rekarver-results-fr.webp 1114w" sizes="(max-width: 1120px) calc(100vw - 32px), 1114px" width="1114" height="746" alt="Les résultats de ReKarver : 90 photos trouvées sur une clé USB, en vignettes, dont trois sélectionnées, et un avis qui propose d’analyser l’espace libre"></a>
+          <figcaption>Parcourez les photos trouvées, sélectionnez celles que vous voulez et enregistrez seulement celles-là</figcaption>
+        </figure>
+        <figure>
+          <a href="../../assets/screens/rekarver-viewer-fr.webp"><img src="../../assets/screens/rekarver-viewer-fr.webp" srcset="../../assets/screens/rekarver-viewer-fr-800.webp 800w, ../../assets/screens/rekarver-viewer-fr.webp 1119w" sizes="(max-width: 760px) calc(100vw - 32px), 534px" width="1119" height="748" alt="La visionneuse de ReKarver montrant une photo récupérée en grand, avec sa taille et sa date de prise" loading="lazy"></a>
+          <figcaption>Voyez chaque photo en grand et vérifiez-la avant de l’enregistrer</figcaption>
+        </figure>
+        <figure>
+          <a href="../../assets/screens/rekarver-drives-fr.webp"><img src="../../assets/screens/rekarver-drives-fr.webp" width="576" height="614" alt="Le premier écran de ReKarver : les disques de cet ordinateur en arborescence et les types d’analyse" loading="lazy"></a>
+          <figcaption>Choisissez le disque ou la carte mémoire et jusqu’où chercher</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
 
   <section class="band">
     <div class="wrap overview">
@@ -82,13 +104,15 @@
         <div class="section-head"><span class="label">Achat</span><h2>Un seul prix, payé une seule fois</h2></div>
         <ul class="buying">
           <li><strong>9,99 $ CA</strong>, payé une seule fois, plus les taxes s'il y a lieu. Aucun abonnement, rien ne se renouvelle.</li>
-          <li><strong>Aucun essai gratuit.</strong> Vous recevez le téléchargement et une clé de licence, à l'écran et par courriel, dès que vous payez.</li>
+          <li><strong>Aucun essai gratuit.</strong> Dès que vous payez, vous pouvez télécharger ReKarver, et votre clé de licence arrive par courriel en quelques minutes.</li>
           <li><strong>Hors ligne.</strong> ReKarver vérifie votre clé sur votre ordinateur et n'a jamais besoin d'Internet, même pour cela.</li>
           <li><strong>Mises à jour :</strong> toutes les versions 1.x sont incluses.</li>
           <li><strong>Remboursement</strong> dans les 30 jours, pour n'importe quelle raison. Voir les <a href="../../fr/conditions/">conditions et remboursements</a>.</li>
           <li>Les commandes sont gérées par <strong>Paddle</strong>, notre revendeur, qui reçoit le paiement et perçoit les taxes.</li>
+          <li><strong>Microsoft Store :</strong> bientôt offert, si vous préférez acheter là. Microsoft s'occupe alors du paiement, des mises à jour et des remboursements.</li>
         </ul>
-        <p class="soon-note">La vente commence bientôt. L'achat n'est pas encore offert.</p>
+        <p class="buy-row"><button type="button" class="btn primary" data-buy="rekarver" hidden>Acheter ReKarver, 9,99 $ CA</button><a class="btn ghost" href="telecharger/" data-buy-show hidden>Déjà acheté? Télécharger</a></p>
+        <p class="soon-note" data-buy-soon>La vente commence bientôt. L'achat n'est pas encore offert.</p>
       </div>
       <div class="spec">
         <span class="label">Configuration requise</span>
@@ -118,5 +142,6 @@
 </footer>
 
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="../../assets/buy.js"></script>
 </body>
 </html>
