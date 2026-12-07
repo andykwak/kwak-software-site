@@ -3,13 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Kwak Software</title>
+<title>Kwak Software : des applications de bureau privées pour Windows, faites à Ottawa</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Kwak Software conçoit des applications de bureau qui fonctionnent sur votre propre ordinateur et laissent vos données personnelles tranquilles.">
 <link rel="canonical" href="https://kwaksoftware.ca/fr/">
 <link rel="alternate" hreflang="en" href="https://kwaksoftware.ca/">
 <link rel="alternate" hreflang="fr" href="https://kwaksoftware.ca/fr/">
 <link rel="alternate" hreflang="x-default" href="https://kwaksoftware.ca/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kwak Software">
+<meta property="og:title" content="Kwak Software : des applications de bureau privées pour Windows, faites à Ottawa">
+<meta property="og:description" content="Kwak Software conçoit des applications de bureau qui fonctionnent sur votre propre ordinateur et laissent vos données personnelles tranquilles.">
+<meta property="og:url" content="https://kwaksoftware.ca/fr/">
+<meta property="og:image" content="https://kwaksoftware.ca/assets/og/kwak-fr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:locale:alternate" content="en_CA">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Organization",
+ "name": "Kwak Software",
+ "url": "https://kwaksoftware.ca/",
+ "logo": "https://kwaksoftware.ca/assets/icon-512.png",
+ "email": "support@kwaksoftware.ca",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Ottawa",
+  "addressRegion": "ON",
+  "addressCountry": "CA"
+ }
+}
+</script>
 <link rel="icon" href="../favicon.ico" sizes="48x48">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -102,6 +129,7 @@ section { padding-block: clamp(2.5rem, 6vw, 4rem); }
 .app-top { display: flex; gap: 0.75rem; align-items: center; flex-wrap: wrap; }
 .pill { font: 500 0.72rem/1 var(--mono); padding: 0.35rem 0.55rem; border-radius: 999px; letter-spacing: 0.04em; }
 .pill.soon { background: var(--red-soft); color: var(--red); }
+.pill.now { background: var(--red); color: #fff; }
 .pill.dev { background: var(--amber-soft); color: var(--amber); }
 .app-main .lede { font-size: 1.05rem; }
 .app-main ul { margin: 0; padding-left: 1.1rem; color: var(--muted); display: grid; gap: 0.3rem; }
@@ -111,12 +139,11 @@ section { padding-block: clamp(2.5rem, 6vw, 4rem); }
 .spec dd { margin: 0.2rem 0 0; font-family: var(--mono); font-size: 0.9rem; overflow-wrap: anywhere; }
 .spec dd.none { color: var(--red); font-weight: 500; }
 .store-note { font-size: 0.9rem; color: var(--muted); }
+.store-badge { display: inline-block; line-height: 0; }
+.store-badge img { height: 40px; width: auto; display: block; }
 .app-link { color: inherit; text-decoration: none; }
 .app-link:hover { color: var(--red); }
 .app-more { font-weight: 600; font-size: 0.95rem; }
-/* Microsoft's Store badge, as Microsoft supplies it (assets/store/). */
-.store-badge { display: inline-block; justify-self: start; line-height: 0; }
-.store-badge img { height: 44px; width: auto; display: block; }
 .apps-small { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1.25rem; }
 .app-small { background: var(--sheet); border: 1px solid var(--line); border-radius: 10px; padding: 1.5rem; display: grid; gap: 0.7rem; align-content: start; min-width: 0; }
 .app-small p { color: var(--muted); }
@@ -216,18 +243,17 @@ footer a { color: var(--muted); }
       <div class="apps">
         <article class="app" id="rekarver">
           <div class="app-main">
-            <div class="app-top"><img class="app-icon-sm" src="../assets/apps/rekarver-128.png" alt="" width="40" height="40"><h3><a class="app-link" href="rekarver/">ReKarver</a></h3><span class="pill soon">Dans le Microsoft Store</span></div>
+            <div class="app-top"><img class="app-icon-sm" src="../assets/apps/rekarver-128.png" alt="" width="40" height="40"><h3><a class="app-link" href="rekarver/">ReKarver</a></h3><span class="pill now">Disponible maintenant</span></div>
             <p class="lede">Récupère vos photos sur une carte mémoire, une clé USB ou un disque dur. L'application lit le disque sans jamais y écrire.</p>
             <ul>
               <li>Retrouve les photos supprimées ou celles d'une carte qui ne s'ouvre plus</li>
               <li>Vous laisse parcourir ce qu'elle a trouvé et garder seulement ce que vous voulez</li>
             </ul>
-            <a class="store-badge" href="https://apps.microsoft.com/detail/9NR99SW304FX?hl=fr-CA"><img src="../assets/store/get-it-from-microsoft-fr.svg" width="161" height="44" alt="Obtenir ReKarver dans le Microsoft Store" lang="fr"></a>
             <p class="app-more"><a href="rekarver/">En savoir plus sur ReKarver</a></p>
           </div>
           <div class="spec">
             <dl>
-              <div><dt>Prix</dt><dd>9,89 $ CA une fois</dd></div>
+              <div><dt>Prix</dt><dd>9,99 $ CA une fois</dd></div>
               <div><dt>Types de photos</dt><dd>JPEG · PNG · HEIC · WebP · AVIF · GIF · BMP · TIFF · RAW d'appareil photo</dd></div>
               <div><dt>Fonctionne sous</dt><dd>Windows</dd></div>
               <div><dt>Compte requis</dt><dd class="none">Non</dd></div>
@@ -237,19 +263,19 @@ footer a { color: var(--muted); }
 
         <article class="app" id="pecan">
           <div class="app-main">
-            <div class="app-top"><img class="app-icon-sm" src="../assets/apps/pecan-banner.svg" alt="" width="40" height="40"><h3><a class="app-link" href="pecan/">Pecan Photo Organizer</a></h3><span class="pill soon">Dans le Microsoft Store</span></div>
+            <div class="app-top"><img class="app-icon-sm" src="../assets/apps/pecan-banner.svg" alt="" width="40" height="40"><h3><a class="app-link" href="pecan/">Pecan Photo Organizer</a></h3><span class="pill now">Disponible maintenant</span></div>
             <p class="lede">Un organiseur rapide pour les photos et les vidéos de votre ordinateur. Tout se passe sur votre ordinateur.</p>
             <ul>
               <li>Affiche les photos et les vidéos des dossiers de votre choix dans une seule chronologie</li>
               <li>Albums, favoris, repérage des doublons et retouches qui ne touchent pas aux originaux</li>
               <li>Modifie vos fichiers seulement si vous le demandez, par exemple pour les renommer</li>
             </ul>
-            <a class="store-badge" href="https://apps.microsoft.com/detail/9MSP59CP607P?hl=fr-CA"><img src="../assets/store/get-it-from-microsoft-fr.svg" width="161" height="44" alt="Obtenir Pecan Photo Organizer dans le Microsoft Store" lang="fr"></a>
+            <p class="store-row"><a class="store-badge" href="https://apps.microsoft.com/detail/9MSP59CP607P?hl=fr-CA"><img src="../assets/store/get-it-from-microsoft-fr.svg" width="161" height="44" alt="Obtenir Pecan Photo Organizer dans le Microsoft Store"></a></p>
             <p class="app-more"><a href="pecan/">En savoir plus sur Pecan Photo Organizer</a></p>
           </div>
           <div class="spec">
             <dl>
-              <div><dt>Prix</dt><dd>Essai gratuit de 14 jours, puis 9,89 $ CA une fois</dd></div>
+              <div><dt>Prix</dt><dd>Essai gratuit de 14 jours, puis 9,99 $ CA une fois</dd></div>
               <div><dt>Fonctionne sous</dt><dd>Windows</dd></div>
               <div><dt>Compte requis</dt><dd class="none">Non</dd></div>
             </dl>

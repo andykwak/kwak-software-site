@@ -8,25 +8,51 @@ No build step: edit the HTML and push.
 
 Each app has its own page: `rekarver/`, `rekarver-documents/`, `pecan/`, `purrsor/` and `phonoout/`, with French copies under
 `fr/` at the same paths. They share `assets/product.css`. The home pages keep a short card for each app
-that links to its page. Each page opens with a banner in the app's icon colours, after ReKarver's splash screen; the colours, icon and line drawing for each app are in one place in the page generator's `LOOK` table (copied into each page). App icons live in `assets/apps/`. Names and branding for the apps still in development aren't final: if a name
+that links to its page. Each page opens with a banner in the app's icon colours, after ReKarver's splash screen; the colours, icon and line drawing for each app are in one place in the page generator's `LOOK` table (copied into each page). App icons live in `assets/apps/`. Screenshots live in `assets/screens/` as WebP (full size 1282 px wide and an 800 px copy, `-fr` for the French page); Pecan's and ReKarver's are their Microsoft Store screenshots without the padding at the sides, so update both together. Names and branding for the apps still in development aren't final: if a name
 changes, rename its folders and update the links on both home pages.
 
 ## Selling
 
-ReKarver and Pecan are sold in the Microsoft Store first ($9.89 CAD there; the Store has no $9.99 tier).
-Their pages, and their cards on the home pages, show Microsoft's Store badge ("Download from the Microsoft Store") linking to
-`https://apps.microsoft.com/detail/<Store ID>` (ReKarver 9NR99SW304FX, Pecan 9MSP59CP607P; French pages add
-`?hl=fr-CA`). The badge files are Microsoft's own, saved unaltered in `assets/store/` (from
-https://get.microsoft.com/images/en-us%20dark.svg and `fr%20dark.svg`; there is no fr-ca one) rather than loaded from Microsoft, so
-visitors' browsers only contact this site. There are no Paddle Buy or Download buttons until Paddle checkout and the
-signed downloads work; the pages say buying on this site comes later. When it opens, add the Buy buttons beside the
-badge, set the website price, and update the terms' opening line. The terms of sale and refunds
+ReKarver and Pecan show their prices (CAD) and a "Buying" section with system requirements.
+
+**Buy buttons.** `assets/buy.js` opens Paddle's checkout over the page. A button marked
+`data-buy="<app>"` stays hidden, and the "Sales open soon" note (`data-buy-soon`) stays shown, until
+`MODE` and that app's client-side token and price id are filled in at the top of the file. Paddle's
+script loads only when someone presses Buy. To test on the real site before going live, add
+`?paddle=sandbox` to the page address: it uses the sandbox token and prices whatever `MODE` says.
+The price ids for Pecan and ReKarver (sandbox and live) are already in; only the tokens and `MODE` are
+missing. After paying, Paddle sends the buyer to the app's thank-you page (`rekarver/thanks/`,
+`fr/rekarver/merci/`, `pecan/thanks/`, `fr/pecan/merci/`). Pecan's page shows "Download the free trial"
+(`data-buy-show`) next to its Buy button, so the trial download appears together with sales.
+In Paddle, under Checkout settings, approve `kwaksoftware.ca` and set the default payment link to
+`https://kwaksoftware.ca/rekarver/`, or live checkouts won't open.
+
+**Downloads.** The signed installers are attached to this repository's GitHub releases,
+`rekarver-v<version>` and `pecan-v<version>` (the app repositories are private, so their releases can't
+be downloaded by buyers). The download pages (`rekarver/download/`, `fr/rekarver/telecharger/`,
+`pecan/download/`, `fr/pecan/telecharger/`) and the thank-you pages link to
+`releases/download/rekarver-v1.0.0/ReKarver-1.0.0.msi` and `releases/download/pecan-v1.0.0/Pecan-1.0.0.msi`;
+change those links for each new version. Pecan's download page is also its free-trial download. The key
+email links to the app's download page (`PRODUCTS` in `signer/wrangler.toml`).
+
+**Microsoft Store.** Pecan is live in the Store (ID 9MSP59CP607P, $9.89 CAD there, since the Store has no
+$9.99 tier): its banner's `store-line` shows Microsoft's badge linking to `https://apps.microsoft.com/detail/<ID>`
+(French pages add `?hl=fr-CA`), and its Buying list says it's also in the Store. ReKarver (9NR99SW304FX) is
+still in certification, so its pages say "Coming soon to the Microsoft Store too"; once it's live, copy
+Pecan's badge and Buying line, and change the terms' Microsoft Store section. The badge files are Microsoft's
+own (`en-us dark.svg` and `fr dark.svg` from get.microsoft.com/images; there is no fr-ca one), saved unaltered
+in `assets/store/` so visitors' browsers don't contact Microsoft. The terms of sale and refunds
 are at `terms/` (French at `fr/conditions/`), and every page's header and footer link to them and to the privacy policy.
 The terms name the seller's legal name (Andrew Kwak, operating as Kwak Software), which Paddle's review asks for;
 keep it the same as the name on the Paddle account. Paddle only handles software, so the site doesn't offer contract work.
 The privacy policy's "Buying on this website" section names Paddle, Cloudflare (makes the licence key)
 and Resend (emails it); each app's privacy page links to it. Keep prices the same on the home cards,
 the product pages and the terms.
+
+## Store artwork
+
+`guidelines/store-art.md` sets out how each app's Microsoft Store poster and box art are laid out,
+with Pecan's as the reference. It isn't published with the site.
 
 ## Fonts
 
@@ -55,7 +81,15 @@ link to that inbox; click it and every message after that is delivered.
 4. Once the certificate is issued, tick **Enforce HTTPS**. Paddle's review requires HTTPS, and without this tick plain
    `http://` addresses load without redirecting.
 
-`sitemap.xml` lists every page and `robots.txt` points to it. Add a page's URL to the sitemap when you add a page.
+`sitemap.xml` lists every page and `robots.txt` points to it. Add a page's URL to the sitemap when you add a page, with a `lastmod` date, and update a page's `lastmod` when its content changes.
+
+Each app page and home page has, in its `<head>`: a title that says what the app does in the words people search
+for (the app's name first), a description of about 150 to 160 characters, link-preview tags (Open Graph and
+`twitter:card`) and product data for search engines (`SoftwareApplication` JSON-LD on app pages, `Organization`
+on home pages). Keep English and French in step, and keep the price and trial in that data the same as the page.
+The preview pictures (1200 × 630) are in `assets/og/`, made by `node guidelines/og/make-og.js` from the
+screenshots and icons; run it again when a screenshot changes. Pages that are on sale show their live state in
+the HTML itself; `data-buy-soon` notes are only for apps not yet on sale.
 
 The site-wide privacy policy is at https://kwaksoftware.ca/privacy/ (French: /fr/confidentialite/). It
 covers the website, contact, the Microsoft Store and your rights, and links to each app's own privacy
