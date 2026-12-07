@@ -35,9 +35,13 @@ be downloaded by buyers). The download pages (`rekarver/download/`, `fr/rekarver
 change those links for each new version. Pecan's download page is also its free-trial download. The key
 email links to the app's download page (`PRODUCTS` in `signer/wrangler.toml`).
 
-**Microsoft Store.** Both apps are waiting on Store certification, so their pages say "Coming soon to
-the Microsoft Store too" (`store-line`) and the Buying lists have a Microsoft Store line. When the Store
-listings are live, replace those with the "Get it from Microsoft" badges (draft PR #20 has them). The terms of sale and refunds
+**Microsoft Store.** Pecan is live in the Store (ID 9MSP59CP607P, $9.89 CAD there, since the Store has no
+$9.99 tier): its banner's `store-line` shows Microsoft's badge linking to `https://apps.microsoft.com/detail/<ID>`
+(French pages add `?hl=fr-CA`), and its Buying list says it's also in the Store. ReKarver (9NR99SW304FX) is
+still in certification, so its pages say "Coming soon to the Microsoft Store too"; once it's live, copy
+Pecan's badge and Buying line, and change the terms' Microsoft Store section. The badge files are Microsoft's
+own (`en-us dark.svg` and `fr dark.svg` from get.microsoft.com/images; there is no fr-ca one), saved unaltered
+in `assets/store/` so visitors' browsers don't contact Microsoft. The terms of sale and refunds
 are at `terms/` (French at `fr/conditions/`), and every page's header and footer link to them and to the privacy policy.
 The terms name the seller's legal name (Andrew Kwak, operating as Kwak Software), which Paddle's review asks for;
 keep it the same as the name on the Paddle account. Paddle only handles software, so the site doesn't offer contract work.
