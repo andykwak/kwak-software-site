@@ -37,6 +37,7 @@
   var THANKS = {
     pecan: { en: "/pecan/thanks/", fr: "/fr/pecan/merci/" },
     rekarver: { en: "/rekarver/thanks/", fr: "/fr/rekarver/merci/" },
+    purrsor: { en: "/purrsor/thanks/", fr: "/fr/purrsor/merci/" },
   };
 
   var forced = /[?&]paddle=sandbox(&|$)/.test(location.search);

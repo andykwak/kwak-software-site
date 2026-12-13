@@ -41,8 +41,11 @@
   <div class="banner" style="--banner: #8E3A5E; --strip: #5E2440">
     <div class="wrap banner-top">
       <p class="crumb"><a href="../#apps">← All apps</a></p>
-      <div class="title-row"><img class="app-icon" src="../assets/apps/purrsor-128.png" alt="" width="96" height="96"><div class="title-text"><h1>Purrsor</h1><span class="pill dev">In development</span></div></div>
+      <div class="title-row"><img class="app-icon" src="../assets/apps/purrsor-128.png" alt="" width="96" height="96"><div class="title-text"><h1>Purrsor</h1></div></div>
       <p class="lede">Puts a cat toy on the end of your mouse pointer, so your cat has something to chase and pounce on. Your mouse keeps working normally.</p>
+      <p class="price-line"><strong>$4.99 CAD</strong>, paid once, plus sales tax where it applies. No subscription.</p>
+      <p class="actions"><button type="button" class="btn primary" data-buy="purrsor" hidden>Buy Purrsor</button></p>
+      <p class="store-line">Coming soon to the Microsoft Store too.</p>
     </div>
     <div class="banner-strip">
       <div class="wrap strip-row">
@@ -60,11 +63,13 @@
           <li>Five toys: a feather wand, a toy mouse on a string, a rainbow ribbon, a laser dot and a buzzing bee</li>
           <li>The toy follows your pointer, and clicks go straight through it to whatever is underneath</li>
           <li>Realistic or cartoon toys, and a choice of how lively they move</li>
-          <li>Lives in the system tray, with keyboard shortcuts to hide the toy or switch to the next one</li>
+          <li>The toy hops when you click, if you like</li>
+          <li>Lives in the notification area, with keyboard shortcuts to hide the toy or switch to the next one</li>
         </ul>
       </div>
       <div class="spec">
         <dl>
+        <div><dt>Price</dt><dd>$4.99 CAD, once</dd></div>
         <div><dt>Runs on</dt><dd>Windows</dd></div>
         <div><dt>Account needed</dt><dd class="none">No</dd></div>
         <div><dt>Internet connection</dt><dd class="none">Not used</dd></div>
@@ -73,11 +78,37 @@
     </div>
   </section>
 
-  <section>
+  <section id="buy">
+    <div class="wrap overview">
+      <div>
+        <div class="section-head"><span class="label">Buying</span><h2>One price, paid once</h2></div>
+        <ul class="buying">
+          <li><strong>$4.99 CAD</strong>, paid once, plus sales tax where it applies. No subscription, and nothing renews.</li>
+          <li><strong>No free trial.</strong> As soon as you pay, you can download Purrsor, and your licence key arrives by email within a few minutes. Purrsor asks for it the first time it starts.</li>
+          <li><strong>Works offline.</strong> Purrsor checks your key on your computer and never needs the internet, not even for that.</li>
+          <li><strong>Updates:</strong> every 1.x version is included.</li>
+          <li><strong>Refunds</strong> within 30 days, for any reason. See the <a href="../terms/">terms and refunds</a>.</li>
+          <li>Orders are handled by <strong>Paddle</strong>, our reseller, which takes the payment and charges any sales tax.</li>
+          <li><strong>Microsoft Store:</strong> coming soon, if you'd rather buy there. Microsoft then handles the payment, updates and refunds.</li>
+        </ul>
+        <p class="buy-row"><button type="button" class="btn primary" data-buy="purrsor" hidden>Buy Purrsor, $4.99 CAD</button><a class="btn ghost" href="download/" data-buy-show>Already bought? Download</a></p>
+        <noscript><p class="note">Buying opens Paddle's checkout, which needs JavaScript. Turn it on for this site to buy.</p></noscript>
+      </div>
+      <div class="spec">
+        <span class="label">System requirements</span>
+        <dl style="margin-top: 0.9rem">
+        <div><dt>Windows</dt><dd>Windows 10 (version 1809 or later) or Windows 11, 64-bit</dd></div>
+        <div><dt>Mouse</dt><dd>Any mouse, trackpad or pen</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
     <div class="wrap"><div class="section-head">
-      <span class="label">Status</span>
-      <h2>Still in the works</h2>
-      <p>Purrsor isn't available yet, and its name and the details on this page may change before it is. <a href="privacy/">Read the privacy policy.</a></p>
+      <span class="label">Privacy</span>
+      <h2>Nothing leaves your PC</h2>
+      <p>Purrsor doesn't connect to the internet, doesn't collect analytics and doesn't need an account. It notices your clicks only to make the toy hop, and never blocks or changes them. <a href="privacy/">Read the privacy policy.</a></p>
     </div></div>
   </section>
 </main>
@@ -90,5 +121,6 @@
 </footer>
 
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="../assets/buy.js"></script>
 </body>
 </html>
