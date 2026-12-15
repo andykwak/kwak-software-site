@@ -31,8 +31,8 @@ In Paddle, under Checkout settings, approve `kwaksoftware.ca` and set the defaul
 `rekarver-v<version>` and `pecan-v<version>` (the app repositories are private, so their releases can't
 be downloaded by buyers). The download pages (`rekarver/download/`, `fr/rekarver/telecharger/`,
 `pecan/download/`, `fr/pecan/telecharger/`) and the thank-you pages link to
-`releases/download/rekarver-v1.0.0/ReKarver-1.0.0.msi` and `releases/download/pecan-v1.0.0/Pecan-1.0.0.msi`;
-change those links for each new version. Pecan's download page is also its free-trial download. The key
+`releases/download/rekarver-v1.1.0/ReKarver-1.1.0.msi` and `releases/download/pecan-v1.0.0/Pecan-1.0.0.msi`;
+change those links for each new version. Pecan's download page is also its free-trial download, and ReKarver's is its free download (free to scan and preview; the key, bought here, saves). The key
 email links to the app's download page (`PRODUCTS` in `signer/wrangler.toml`).
 
 **Microsoft Store.** Pecan is live in the Store (ID 9MSP59CP607P, $9.89 CAD there, since the Store has no
