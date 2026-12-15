@@ -11,8 +11,8 @@ export const APP_TEXT = {
   },
   rekarver: {
     title: "ReKarver",
-    en: "ReKarver asks for the key the first time it starts.",
-    fr: "ReKarver demande la clé la première fois qu'il démarre.",
+    en: "ReKarver asks for the key the first time you press Save selected.",
+    fr: "ReKarver demande la clé la première fois que vous appuyez sur Enregistrer la sélection.",
   },
   purrsor: {
     title: "Purrsor",
