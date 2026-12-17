@@ -29,6 +29,7 @@
       prices: {
         pecan: "pri_01m90pz8mx8cc0rqhd8339f2bm",
         rekarver: "pri_01m90q082vwjjpk2d7g535psrn",
+        // mailmove: the $24.99 CAD price on the MailMove product, once it exists.
       },
     },
   };
@@ -37,6 +38,7 @@
   var THANKS = {
     pecan: { en: "/pecan/thanks/", fr: "/fr/pecan/merci/" },
     rekarver: { en: "/rekarver/thanks/", fr: "/fr/rekarver/merci/" },
+    mailmove: { en: "/mailmove/thanks/", fr: "/fr/mailmove/merci/" },
   };
 
   var forced = /[?&]paddle=sandbox(&|$)/.test(location.search);

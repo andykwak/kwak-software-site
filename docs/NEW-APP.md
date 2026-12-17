@@ -49,7 +49,7 @@ The app repositories are private. If you can't reach one, ask the owner to add i
 | --- | --- |
 | 14-day trial counted on the PC, then a limited mode | Pecan: after 14 days only the timeline and viewer work |
 | 14-day trial, then a key | PhonoOut |
-| Free preview with a limit, then a key | MailMove: 50 messages per mailbox |
+| Free preview with a limit, then a key | MailMove: 50 messages per folder |
 | Paid only, key asked on first run | Purrsor |
 | Paid only, pay then download, no trial | ReKarver |
 
