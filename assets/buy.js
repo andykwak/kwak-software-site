@@ -29,9 +29,7 @@
       prices: {
         pecan: "pri_01m90pz8mx8cc0rqhd8339f2bm",
         rekarver: "pri_01m90q082vwjjpk2d7g535psrn",
-        // Purrsor's live CA$4.99 price (product pro_01m90px9kfdyvryd7067q99d6y). Empty until it's
-        // added in Paddle, so its Buy button stays hidden and the page says sales open soon.
-        purrsor: "",
+        purrsor: "pri_01ma33tyx8bvhysd6tv50hh3wx", // CA$4.99, made 2026-12-17
       },
     },
   };
