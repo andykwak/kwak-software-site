@@ -37,9 +37,9 @@ email links to the app's download page (`PRODUCTS` in `signer/wrangler.toml`).
 
 **Microsoft Store.** Pecan is live in the Store (ID 9MSP59CP607P, $9.89 CAD there, since the Store has no
 $9.99 tier): its banner's `store-line` shows Microsoft's badge linking to `https://apps.microsoft.com/detail/<ID>`
-(French pages add `?hl=fr-CA`), and its Buying list says it's also in the Store. ReKarver (9NR99SW304FX) is
-still in certification, so its pages say "Coming soon to the Microsoft Store too"; once it's live, copy
-Pecan's badge and Buying line, and change the terms' Microsoft Store section. The badge files are Microsoft's
+(French pages add `?hl=fr-CA`), and its Buying list says it's also in the Store. ReKarver is in the Store as a
+free MSI product (ID XP9J6G8QTRJRM3; the old MSIX product 9NR99SW304FX was dropped), with the same badge; its key is still
+bought here through Paddle, so its Store lines say "free download" and give no Store price. The badge files are Microsoft's
 own (`en-us dark.svg` and `fr dark.svg` from get.microsoft.com/images; there is no fr-ca one), saved unaltered
 in `assets/store/` so visitors' browsers don't contact Microsoft. The terms of sale and refunds
 are at `terms/` (French at `fr/conditions/`), and every page's header and footer link to them and to the privacy policy.
