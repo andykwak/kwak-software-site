@@ -20,9 +20,9 @@ export const APP_TEXT = {
     fr: "Purrsor demande la clé la première fois qu'il démarre. Vous pouvez aussi choisir Entrer une clé de licence… dans son menu, dans la zone de notification de la barre des tâches, ou ouvrir le fichier joint.",
   },
   phono: {
-    title: "Phono",
-    en: "In Phono, open Settings > Licence.",
-    fr: "Dans Phono, ouvrez Paramètres > Licence.",
+    title: "PhonoOut",
+    en: "In PhonoOut, open Settings (the gear button) > Licence.",
+    fr: "Dans PhonoOut, ouvrez Settings (le bouton en forme d'engrenage) > Licence. PhonoOut est en anglais.",
   },
   mailmove: {
     title: "MailMove",
