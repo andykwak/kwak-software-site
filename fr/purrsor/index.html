@@ -41,8 +41,11 @@
   <div class="banner" style="--banner: #8E3A5E; --strip: #5E2440">
     <div class="wrap banner-top">
       <p class="crumb"><a href="../../fr/#apps">← Toutes les applications</a></p>
-      <div class="title-row"><img class="app-icon" src="../../assets/apps/purrsor-128.png" alt="" width="96" height="96"><div class="title-text"><h1>Purrsor</h1><span class="pill dev">En développement</span></div></div>
+      <div class="title-row"><img class="app-icon" src="../../assets/apps/purrsor-128.png" alt="" width="96" height="96"><div class="title-text"><h1>Purrsor</h1></div></div>
       <p class="lede">Ajoute un jouet pour chat au bout du pointeur de votre souris, pour que votre chat ait quelque chose à pourchasser. Votre souris continue de fonctionner normalement.</p>
+      <p class="price-line"><strong>4,99 $ CA</strong>, payé une seule fois, plus les taxes s'il y a lieu. Aucun abonnement.</p>
+      <p class="actions"><button type="button" class="btn primary" data-buy="purrsor" hidden>Acheter Purrsor</button></p>
+      <p class="store-line">Bientôt offert dans le Microsoft Store aussi.</p>
     </div>
     <div class="banner-strip">
       <div class="wrap strip-row">
@@ -60,11 +63,13 @@
           <li>Cinq jouets : une canne à plumes, une souris au bout d'une ficelle, un ruban arc-en-ciel, un point laser et une abeille</li>
           <li>Le jouet suit votre pointeur, et vos clics passent au travers jusqu'à ce qu'il y a dessous</li>
           <li>Jouets réalistes ou en dessin animé, et vous choisissez à quel point ils sont vifs</li>
+          <li>Le jouet sautille quand vous cliquez, si vous le voulez</li>
           <li>Se trouve dans la zone de notification, avec des raccourcis clavier pour cacher le jouet ou passer au suivant</li>
         </ul>
       </div>
       <div class="spec">
         <dl>
+        <div><dt>Prix</dt><dd>4,99 $ CA, une seule fois</dd></div>
         <div><dt>Fonctionne sous</dt><dd>Windows</dd></div>
         <div><dt>Compte requis</dt><dd class="none">Non</dd></div>
         <div><dt>Connexion Internet</dt><dd class="none">Non utilisée</dd></div>
@@ -73,11 +78,37 @@
     </div>
   </section>
 
-  <section>
+  <section id="acheter">
+    <div class="wrap overview">
+      <div>
+        <div class="section-head"><span class="label">Achat</span><h2>Un seul prix, payé une seule fois</h2></div>
+        <ul class="buying">
+          <li><strong>4,99 $ CA</strong>, payé une seule fois, plus les taxes s'il y a lieu. Aucun abonnement, rien ne se renouvelle.</li>
+          <li><strong>Aucun essai gratuit.</strong> Dès que vous payez, vous pouvez télécharger Purrsor, et votre clé de licence arrive par courriel en quelques minutes. Purrsor la demande la première fois qu'il démarre.</li>
+          <li><strong>Hors ligne.</strong> Purrsor vérifie votre clé sur votre ordinateur et n'a jamais besoin d'Internet, même pour cela.</li>
+          <li><strong>Mises à jour :</strong> toutes les versions 1.x sont incluses.</li>
+          <li><strong>Remboursement</strong> dans les 30 jours, pour n'importe quelle raison. Voir les <a href="../../fr/conditions/">conditions et remboursements</a>.</li>
+          <li>Les commandes sont gérées par <strong>Paddle</strong>, notre revendeur, qui reçoit le paiement et perçoit les taxes.</li>
+          <li><strong>Microsoft Store :</strong> bientôt offert, si vous préférez acheter là. Microsoft s'occupe alors du paiement, des mises à jour et des remboursements.</li>
+        </ul>
+        <p class="buy-row"><button type="button" class="btn primary" data-buy="purrsor" hidden>Acheter Purrsor, 4,99 $ CA</button><a class="btn ghost" href="telecharger/" data-buy-show>Déjà acheté? Télécharger</a></p>
+        <noscript><p class="note">L'achat ouvre la page de paiement de Paddle, qui a besoin de JavaScript. Activez-le pour ce site pour acheter.</p></noscript>
+      </div>
+      <div class="spec">
+        <span class="label">Configuration requise</span>
+        <dl style="margin-top: 0.9rem">
+        <div><dt>Windows</dt><dd>Windows 10 (version 1809 ou plus récente) ou Windows 11, 64 bits</dd></div>
+        <div><dt>Souris</dt><dd>N'importe quelle souris, pavé tactile ou stylet</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
     <div class="wrap"><div class="section-head">
-      <span class="label">État</span>
-      <h2>En cours de développement</h2>
-      <p>Purrsor n'est pas encore offerte; son nom et les détails de cette page pourraient changer d'ici là. <a href="confidentialite/">Lire la politique de confidentialité.</a></p>
+      <span class="label">Confidentialité</span>
+      <h2>Rien ne quitte votre PC</h2>
+      <p>Purrsor ne se connecte pas à Internet, ne recueille aucune statistique et n'a pas besoin de compte. Il remarque vos clics seulement pour faire sautiller le jouet, sans jamais les bloquer ni les modifier. <a href="confidentialite/">Lire la politique de confidentialité.</a></p>
     </div></div>
   </section>
 </main>
@@ -90,5 +121,6 @@
 </footer>
 
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="../../assets/buy.js"></script>
 </body>
 </html>
