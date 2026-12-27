@@ -16,8 +16,8 @@ export const APP_TEXT = {
   },
   purrsor: {
     title: "Purrsor",
-    en: "Purrsor asks for the key the first time it starts. You can also choose Enter a licence key… in its menu in the taskbar's notification area, or open the attached file.",
-    fr: "Purrsor demande la clé la première fois qu'il démarre. Vous pouvez aussi choisir Entrer une clé de licence… dans son menu, dans la zone de notification de la barre des tâches, ou ouvrir le fichier joint.",
+    en: "Purrsor asks for the key the first time it starts: paste it, or choose Open licence file… and pick the attached file. Later, Enter a licence key… in its settings window takes another one.",
+    fr: "Purrsor demande la clé la première fois qu'il démarre : collez-la, ou choisissez Ouvrir un fichier de licence… et prenez le fichier joint. Plus tard, Entrer une clé de licence… dans sa fenêtre des réglages en accepte une autre.",
   },
   phono: {
     title: "Phono",

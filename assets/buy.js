@@ -29,6 +29,7 @@
       prices: {
         pecan: "pri_01m90pz8mx8cc0rqhd8339f2bm",
         rekarver: "pri_01m90q082vwjjpk2d7g535psrn",
+        purrsor: "pri_01ma33tyx8bvhysd6tv50hh3wx", // CA$4.99, made 2026-12-17
       },
     },
   };
@@ -37,6 +38,7 @@
   var THANKS = {
     pecan: { en: "/pecan/thanks/", fr: "/fr/pecan/merci/" },
     rekarver: { en: "/rekarver/thanks/", fr: "/fr/rekarver/merci/" },
+    purrsor: { en: "/purrsor/thanks/", fr: "/fr/purrsor/merci/" },
   };
 
   var forced = /[?&]paddle=sandbox(&|$)/.test(location.search);
