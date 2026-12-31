@@ -104,6 +104,10 @@ footer .wrap { padding-block: 2rem; display: flex; justify-content: space-betwee
 /* Price under the banner's lede, and the buying section's list. */
 .banner .price-line { font-family: var(--mono); font-size: 0.95rem; color: rgba(255, 255, 255, 0.9); max-width: 58ch; }
 .banner .price-line strong { color: #fff; font-weight: 500; font-size: 1.05rem; }
+/* Microsoft's Store badge (assets/store/), used as Microsoft supplies it: no recolouring or cropping. */
+.store-badge { display: inline-block; line-height: 0; vertical-align: middle; }
+.store-badge img { height: 44px; width: auto; display: block; }
+.store-line:has(.store-badge) { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; }
 .store-line { margin-top: 0.6rem; font-size: 0.92rem; color: var(--muted); }
 .banner .store-line { color: rgba(255, 255, 255, 0.85); }
 .buying { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.5rem; color: var(--muted); }

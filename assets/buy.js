@@ -29,7 +29,7 @@
       prices: {
         pecan: "pri_01m90pz8mx8cc0rqhd8339f2bm",
         rekarver: "pri_01m90q082vwjjpk2d7g535psrn",
-        // mailmove: the $24.99 CAD price on the MailMove product, once it exists.
+        mailmove: "pri_01ma33vszvkmne9nz3n668h3j8", // CA$24.99, made 2026-12-17
       },
     },
   };
