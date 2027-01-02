@@ -29,6 +29,7 @@
       prices: {
         pecan: "pri_01m90pz8mx8cc0rqhd8339f2bm",
         rekarver: "pri_01m90q082vwjjpk2d7g535psrn",
+        phono: "pri_01mba0rp7dqe7885bhysm000rb", // PhonoOut, CA$9.99, made 2027-01-01
       },
     },
   };
@@ -37,6 +38,7 @@
   var THANKS = {
     pecan: { en: "/pecan/thanks/", fr: "/fr/pecan/merci/" },
     rekarver: { en: "/rekarver/thanks/", fr: "/fr/rekarver/merci/" },
+    phono: { en: "/phonoout/thanks/", fr: "/fr/phonoout/merci/" },
   };
 
   var forced = /[?&]paddle=sandbox(&|$)/.test(location.search);
