@@ -43,8 +43,7 @@ PADDLE_ENV = "live"
 EMAIL_FROM = "Kwak Software <licences@kwaksoftware.ca>"
 SUPPORT_EMAIL = "support@kwaksoftware.ca"
 KWAK_PUBLIC_KEY = "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEaf/APNB1xL3CSVNpBJUpiVMx2id9w1ntEqr2mcmoOBZbHKmd5RlGVgxsFHKhLB0KUatQn/ATI9fm0H+UbL2aAw=="
-# Live Paddle product ids (made 2026-12-04). PhonoOut (app id "phono") can be bought once its price is
-# added in Paddle and in assets/buy.js. Purrsor (pro_01m90px9kfdyvryd7067q99d6y) and MailMove
+# Live Paddle product ids (made 2026-12-04). PhonoOut's app id is "phono". Purrsor (pro_01m90px9kfdyvryd7067q99d6y) and MailMove
 # (pro_01m90pxvw0eb04c7ev8ty0ceqs) aren't on sale here yet; add each when its pages go up.
 PRODUCTS = '''
 {

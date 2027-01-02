@@ -29,7 +29,7 @@
       prices: {
         pecan: "pri_01m90pz8mx8cc0rqhd8339f2bm",
         rekarver: "pri_01m90q082vwjjpk2d7g535psrn",
-        phono: "", // PhonoOut: its Buy button stays hidden until the live price id is here
+        phono: "pri_01mba0rp7dqe7885bhysm000rb", // PhonoOut, CA$9.99, made 2027-01-01
       },
     },
   };
